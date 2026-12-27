@@ -1,0 +1,17 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 签名与密钥
+*.jks
+*.keystore
+secrets.properties
+
+# Local assistant instructions (optional)
+/AGENTS.md

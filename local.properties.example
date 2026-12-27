@@ -1,0 +1,9 @@
+# 复制本文件为 local.properties 并填入你自己的配置（local.properties 已被 .gitignore 排除，不会提交到 Git）
+sdk.dir=/path/to/Android/Sdk
+WAQI_TOKEN=replace_with_your_waqi_token
+
+# 可选：Release APK 私有签名配置（仅保留在本地，切勿提交到 Git）
+# RELEASE_STORE_FILE=/path/to/weatheraqi-release.jks
+# RELEASE_STORE_PASSWORD=replace_with_store_password
+# RELEASE_KEY_ALIAS=weatheraqi
+# RELEASE_KEY_PASSWORD=replace_with_key_password

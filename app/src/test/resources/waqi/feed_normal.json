@@ -1,0 +1,63 @@
+{
+  "status": "ok",
+  "data": {
+    "aqi": 73,
+    "idx": 1451,
+    "attributions": [
+      {
+        "url": "https://sthj.sh.gov.cn/",
+        "name": "Shanghai Environment Monitoring Center (SEMC)"
+      },
+      {
+        "url": "https://waqi.info/",
+        "name": "World Air Quality Index Project"
+      }
+    ],
+    "city": {
+      "geo": [31.2047372, 121.4489017],
+      "name": "Shanghai (上海)",
+      "url": "https://aqicn.org/city/shanghai"
+    },
+    "dominentpol": "pm25",
+    "iaqi": {
+      "co": { "v": 6.4 },
+      "dew": { "v": 11.0 },
+      "h": { "v": 56.0 },
+      "no2": { "v": 22.8 },
+      "o3": { "v": 31.2 },
+      "p": { "v": 1018.5 },
+      "pm10": { "v": 45.0 },
+      "pm25": { "v": 73.0 },
+      "so2": { "v": 4.1 },
+      "t": { "v": 18.5 },
+      "w": { "v": 2.3 }
+    },
+    "time": {
+      "s": "2026-12-24 17:00:00",
+      "tz": "+08:00",
+      "v": 1798131600,
+      "iso": "2026-12-24T17:00:00+08:00"
+    },
+    "forecast": {
+      "daily": {
+        "o3": [
+          { "avg": 24, "day": "2026-12-24", "max": 39, "min": 12 },
+          { "avg": 28, "day": "2026-12-25", "max": 42, "min": 14 }
+        ],
+        "pm10": [
+          { "avg": 40, "day": "2026-12-24", "max": 58, "min": 25 }
+        ],
+        "pm25": [
+          { "avg": 68, "day": "2026-12-24", "max": 89, "min": 46 },
+          { "avg": 52, "day": "2026-12-25", "max": 71, "min": 33 }
+        ],
+        "uvi": [
+          { "avg": 2, "day": "2026-12-24", "max": 4, "min": 0 }
+        ]
+      }
+    },
+    "debug": {
+      "sync": "2026-12-24T17:05:10+08:00"
+    }
+  }
+}

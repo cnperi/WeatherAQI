@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">WeatherAQI</string>
+    <string name="widget_name">空气质量 AQI（3×2 详情）</string>
+    <string name="widget_description">显示当前选中站点的实时 AQI、等级、主污染物与更新时间</string>
+    <string name="widget_mini_name">空气质量 AQI（1×1 迷你）</string>
+    <string name="widget_mini_description">1×1 极简图标卡片，按等级着色显示当前 AQI 与评价等级</string>
+</resources>

@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "data": [
+    {
+      "uid": 1451,
+      "aqi": "73",
+      "time": {
+        "tz": "+08:00",
+        "stime": "2026-12-24 17:00:00"
+      },
+      "station": {
+        "name": "Shanghai (上海)",
+        "geo": [31.2047372, 121.4489017]
+      }
+    },
+    {
+      "uid": 1452,
+      "aqi": "-",
+      "time": {
+        "tz": "+08:00",
+        "stime": "2026-12-24 16:00:00"
+      },
+      "station": {
+        "name": "Pudong New Area (浦东新区)",
+        "geo": [31.233, 121.544]
+      }
+    },
+    {
+      "aqi": "55",
+      "station": {
+        "name": "Malformed Missing UID"
+      }
+    }
+  ]
+}

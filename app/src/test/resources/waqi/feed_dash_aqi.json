@@ -1,0 +1,19 @@
+{
+  "status": "ok",
+  "data": {
+    "aqi": "-",
+    "idx": 9001,
+    "city": {
+      "geo": [39.9042, 116.4074],
+      "name": "Sample Offline Station"
+    },
+    "dominentpol": "",
+    "iaqi": {
+      "pm25": { "v": 19.0 }
+    },
+    "time": {
+      "s": "2026-12-24 16:00:00",
+      "tz": "+08:00"
+    }
+  }
+}
