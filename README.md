@@ -87,4 +87,3 @@ cp local.properties.example local.properties
 - **UI**：Kotlin 2.2 · Jetpack Compose (Material 3) · 原生 Canvas 图表与离线矢量地图
 - **桌面小组件 & 后台**：Jetpack Glance · WorkManager · DataStore Preferences
 - **网络与序列化**：Retrofit 2 · OkHttp 4 · kotlinx.serialization
-- **架构设计说明**：详见 [docs/mvp.md](docs/mvp.md)
